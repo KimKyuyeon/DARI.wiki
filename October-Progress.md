@@ -9,4 +9,6 @@
 - Sign-up
 
 3. UI
+- Fragment configuration
+- Main UI
 - Navigation menu (Developer / Opensource)
