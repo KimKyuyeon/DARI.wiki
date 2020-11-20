@@ -1,7 +1,7 @@
 1. Splash Display
 Initial Display
 
-![](https://user-images.githubusercontent.com/64020092/99768508-3adaf580-2b48-11eb-8969-392457018de3.jpeg)
+![](https://user-images.githubusercontent.com/64020092/99768508-3adaf580-2b48-11eb-8969-392457018de3.jpeg) 옆에 나올 수 있어
 
 2. Login Display
 
