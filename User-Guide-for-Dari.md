@@ -5,8 +5,7 @@ Initial Display
 
 2. Login Display
 
-
-https://user-images.githubusercontent.com/64020092/99767485-78d71a00-2b46-11eb-874e-b278a50c1bf1.png
+![](https://user-images.githubusercontent.com/64020092/99767485-78d71a00-2b46-11eb-874e-b278a50c1bf1.png)
 
 3. Signin Display
 
