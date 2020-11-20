@@ -6,8 +6,7 @@ Initial Display
 2. Login Display
 
 
-![](https://postfiles.pstatic.net/MjAyMDExMjBfMTcz/MDAxNjA1ODUzNjc2MTY3.VFz2mYLicS8qVIvSyRoXipKtpKCF2Cjp1moVMrmTKKwg.PcEx_SwYlc0O-FYYy-HVlS0iFqSSIer8JK1R7HahhUEg.PNG.kim4466251/image.png?type=w773)
-
+https://user-images.githubusercontent.com/64020092/99767485-78d71a00-2b46-11eb-874e-b278a50c1bf1.png
 
 3. Signin Display
 
