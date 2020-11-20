@@ -12,3 +12,7 @@
 - Fragment configuration
 - Main UI
 - Navigation menu (Developer / Opensource)
+
+1005~1019
+
+1. ARCore 
