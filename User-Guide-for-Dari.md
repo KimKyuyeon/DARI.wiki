@@ -19,13 +19,13 @@ When you enter the correct information and click the "SIGN UP" button below, the
 
 4. Initial execution display
 
-1. Delete Button : button to remove furniture placed.
+- Delete Button : button to remove furniture placed.
 
-2. Screenshot Button : The button to capture the current screen where furniture is placed.
+- Screenshot Button : The button to capture the current screen where furniture is placed.
 
-3. Set Button : A button that activates a dept or pops up that activates a dept map.
+- Set Button : A button that activates a dept or pops up that activates a dept map.
 
-4. Home Button : button to display home screen for furniture selection.
+- Home Button : button to display home screen for furniture selection.
 
 ![](https://user-images.githubusercontent.com/64020092/99771979-51378000-2b4d-11eb-9ff9-a11fd36287d9.png)
 
