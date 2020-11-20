@@ -1,7 +1,7 @@
 1. Splash Display
 Initial Display
 
-![]( /Users/kimkyuyeon/Pictures/그림1.png)
+![](https://postfiles.pstatic.net/MjAyMDExMjBfMjMg/MDAxNjA1ODUzNjY0OTkx.pAEV_hQcuAiKnjVjelu6mp13RMABtoPaLRHRypNqKgsg.WJnf9i5zvPVfTtQz8VYRbQxwD0KxqxLJULB5yiCjDLkg.PNG.kim4466251/image.png?type=w773)
 
 2. Login Display
 
