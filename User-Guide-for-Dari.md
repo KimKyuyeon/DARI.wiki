@@ -13,7 +13,7 @@ Initial Display
 
 4. Initial execution display
 
-![](https://user-images.githubusercontent.com/64020092/99769553-db7de500-2b49-11eb-90dc-7b8d758a1c8c.png)
+![](https://user-images.githubusercontent.com/64020092/99771979-51378000-2b4d-11eb-9ff9-a11fd36287d9.png)
 
 5. Deletion Button
 
