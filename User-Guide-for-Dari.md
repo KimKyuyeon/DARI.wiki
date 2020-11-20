@@ -33,7 +33,7 @@ Initial Display
 
 9. Home Display
 
-![](https://user-images.githubusercontent.com/64020092/99769908-6828a300-2b4a-11eb-82ac-7a5b56dd3bd5.png)
+![](https://user-images.githubusercontent.com/64020092/99771342-51834b80-2b4c-11eb-82ed-3b6c918c3920.png)
 
 10. Menu
 
