@@ -23,7 +23,7 @@ When you enter the correct information and click the "SIGN UP" button below, the
 
 - Screenshot Button : The button to capture the current screen where furniture is placed.
 
-- Set Button : A button that activates a dept or pops up that activates a dept map.
+- Set Button : A button that activates a depth or pops up that activates a depth map.
 
 - Home Button : button to display home screen for furniture selection.
 
