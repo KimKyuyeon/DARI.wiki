@@ -1,4 +1,4 @@
-0928~1004
+0928~1011
 
 1. ARCore
 - Object Repositioning
@@ -13,6 +13,16 @@
 - Main UI
 - Navigation menu (Developer / Opensource)
 
-1005~1019
+1012~1025
 
 1. ARCore 
+- Object resizing
+- Object Rotation
+
+2. Firebase
+- Login
+- Profile
+
+3. UI
+- If category clicked, object image appear
+- Profile
