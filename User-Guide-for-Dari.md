@@ -1,7 +1,7 @@
 1. Splash Display
 Initial Display
 
-![](https://user-images.githubusercontent.com/64020092/99768010-73c69a80-2b47-11eb-8db6-6999b2f4ff49.jpeg)
+![](https://user-images.githubusercontent.com/64020092/99768425-14b55580-2b48-11eb-8fff-9372c49bb7bc.jpeg)
 
 2. Login Display
 
