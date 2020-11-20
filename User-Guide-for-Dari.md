@@ -1,7 +1,7 @@
 1. Splash Display
 Initial Display
 
-![](/Users/kimkyuyeon/Pictures/그림1.png)
+![]( /Users/kimkyuyeon/Pictures/그림1.png)
 
 2. Login Display
 
