@@ -1,4 +1,4 @@
-Implmented By: Android Studio, Java
+Implmented With: Android Studio, Java
 
 Installation Environment:
 
