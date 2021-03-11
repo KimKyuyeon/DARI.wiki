@@ -13,3 +13,6 @@ Android Studio App module:
 
 Library:
 
+>> implementation 'com.google.ar:core:1.19.0'
+>>
+
