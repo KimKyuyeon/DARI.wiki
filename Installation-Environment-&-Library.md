@@ -14,5 +14,6 @@ Android Studio App module:
 Library:
 
 > implementation 'com.google.ar:core:1.19.0'
+>
 > implementation 'de.javagl:obj:0.2.1'
 
