@@ -6,7 +6,9 @@ Installation Environment:
 
 Android Studio App module:
 >> manifests: includes the file "AndroidManifest.xml"
+
 >> java: Contains Java source code files, including JUnit test code.
+
 >> res: Contains all non-code resources (XML layout, UI string, bitmap image, etc.)
 
 Library:
