@@ -54,3 +54,35 @@ public void onSurfaceCreated(GL10 gl, EGLConfig config) {
         }
     }
 </code></pre>
+3. OnDrawFrame: render the object by rotating it through.
+The obj_file, png_file variables include the corresponding obj file and texture file, set the Depth-related settings, return to the try catch syntax above, set the coordinate and scale values of the object through the updateModelMatrix method, and render the object through the draw method.
+
+<pre><code>
+@Override
+    public void onDrawFrame(GL10 gl) {
+        try {
+            for (ColoredAnchor coloredAnchor : anchors) {
+                // Update and draw the model and its shadow.
+                virtualObject.updateModelMatrix(anchorMatrix, scaleFactor);
+                virtualObject.draw(viewmtx, projmtx, colorCorrectionRgba, coloredAnchor.color);
+            }
+        } catch (Throwable t) {
+            // Avoid crashing the application due to unhandled exceptions.
+            Log.e(TAG, "Exception on the OpenGL thread", t);
+        }
+        //3D 객체 교체시 필요
+        if (isObjectReplaced) {
+            isObjectReplaced = false;
+            try {
+                virtualObject.createOnGlThread(this, obj_file, png_file);
+                virtualObject.setBlendMode(BlendMode.AlphaBlending);
+                virtualObject.setDepthTexture(
+                        depthTexture.getTextureId(), depthTexture.getWidth(), depthTexture.getHeight());//Depth Settings(depth 적용)
+                virtualObject.setMaterialProperties(0.0f, 2.0f, 0.5f, 6.0f);
+            } catch (IOException e) {
+                e.printStackTrace();
+            }
+            return;
+        }
+    }
+</code></pre>
