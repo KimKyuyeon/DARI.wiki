@@ -1,4 +1,7 @@
 1. Move
+
+***
+
 [1] In the onCreate function, a surfaceview is formed, an object is created when touched, and moved to the tapHelper class.
 
 <pre><code>
@@ -44,6 +47,7 @@ public boolean onScroll(MotionEvent e1, MotionEvent e2, float distanceX, float d
                             }
 </code></pre>
 2. Rotation
+***
 [1]The onTouchEvent method in the RotationGestureDetector class receives the (x, y) coordinate value of the point when touched with two fingers.
 
 [2] Calculates the angle value when handled through the received (x, y) coordinate value.
@@ -69,7 +73,11 @@ Matrix.setRotateM(mRotationMatrix, 0, GlobalClass.rotateF, 0.0f, 1.0f, 0.0f);
     GLES20.glUseProgram(program);
 </code></pre>
 
-3. Remove: When the trash can button is pressed, the delete method linked to the button prevents the object from being tracked in the array variable that contains the object when the number of objects is 1 or more, and removes the object using remove().
+3. Remove
+
+***
+
+When the trash can button is pressed, the delete method linked to the button prevents the object from being tracked in the array variable that contains the object when the number of objects is 1 or more, and removes the object using remove().
 <pre><code>
 public void deleteMethod(View v) {
         if (anchors.size() >= 1) {
@@ -81,6 +89,11 @@ public void deleteMethod(View v) {
 </code></pre>
 
 4. Scale Modification
+
+***
+
+1x for 1.0f side and 2x for 2.0f side in scaleFactor variable
+The updateModelMatrix method on the ObjectRender is the method that sets the scale of the model and multiplies the overall scale by the parameter.
 <pre><code>
 for (ColoredAnchor coloredAnchor : anchors) {
      
