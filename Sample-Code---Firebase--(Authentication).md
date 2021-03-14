@@ -47,3 +47,41 @@ firebaseAuth.createUserWithEmailAndPassword(email, pwd).addOnCompleteListener(Si
                                         Toast.makeText(LoginActivity.this, "Login Successful", Toast.LENGTH_SHORT).show();
                                     }
 </code></pre>
+
+3. My Profile
+
+<pre><code>
+final FirebaseAuth firebaseAuth = FirebaseAuth.getInstance();
+
+        if (firebaseAuth.getCurrentUser() != null) {
+            firebaseUser = firebaseAuth.getCurrentUser();
+        }
+        if (firebaseUser != null) {
+            // Name, email address, and profile photo Url
+            // Get a reference to your user
+            final FirebaseDatabase database = FirebaseDatabase.getInstance();
+            DatabaseReference ref = database.getReference("server/path/to/profile");
+            String name = firebaseUser.getDisplayName();
+            String email = firebaseUser.getEmail();
+            user_name.setText(name);
+            user_email.setText(email);
+            user_name.setText(firebaseUser.getDisplayName());
+
+            imageView.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    openGallery();
+                }
+            });
+            pictureListener = new PictuteListener() {
+                @Override
+                public void onProfilePictureUpdated() {
+                    Uri uri = firebaseUser.getPhotoUrl();
+                    Glide.with(getActivity()).load(uri).into(imageView);
+                }
+            };
+            Uri profilePicture = firebaseUser.getPhotoUrl();
+            Glide.with(this).load(profilePicture).placeholder(R.drawable.profile_image).into(imageView);
+        }
+
+</code></pre>
