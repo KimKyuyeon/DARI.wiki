@@ -1,4 +1,4 @@
-#DARI
+**# DARI**
 
 DARI stands for Depth Augmented Reality Interior. 
 
