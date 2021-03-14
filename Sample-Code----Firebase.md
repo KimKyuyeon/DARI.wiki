@@ -1,3 +1,6 @@
+Firebase (Authentication)
+
+1. Sign up
 
 <pre><code>
 
@@ -6,11 +9,6 @@ firebaseAuth.createUserWithEmailAndPassword(email, pwd).addOnCompleteListener(Si
                         @Override
 
                         public void onComplete(@NonNull Task<AuthResult> task) {
-
-
-
-
-                            //가입 성공시
 
                             if (task.isSuccessful()) {
 
@@ -27,24 +25,13 @@ firebaseAuth.createUserWithEmailAndPassword(email, pwd).addOnCompleteListener(Si
 
 
 
-
-
-
-
-                                //해쉬맵 테이블을 파이어베이스 데이터베이스에 저장
-
                                 HashMap<Object, String> hashMap = new HashMap<>();
-
-
-
 
                                 hashMap.put("uid", uid);
 
                                 hashMap.put("email", email);
 
                                 hashMap.put("name",name);
-
-
 
 
                                 FirebaseDatabase database = FirebaseDatabase.getInstance();
@@ -54,4 +41,14 @@ firebaseAuth.createUserWithEmailAndPassword(email, pwd).addOnCompleteListener(Si
                                 reference.child(uid).setValue(hashMap);
 
 
+                                Intent intent = new Intent(SignUpActivity.this, LoginActivity.class);
+
+                                startActivity(intent);
+
+                                finish();
+
+                                Toast.makeText(SignUpActivity.this, "회원가입에 성공하셨습니다.", Toast.LENGTH_SHORT).show();
+
+
+                            }
 </code></pre>
