@@ -3,7 +3,7 @@
 <pre><code>
 
     public void downloadBytes(){
-        FirebaseStorage storage = FirebaseStorage.getInstance("gs://downloadtest-e0c32.appspot.com");
+        FirebaseStorage storage = FirebaseStorage.getInstance(instance_dir);
 
         StorageReference storageRef = storage.getReference();
 
