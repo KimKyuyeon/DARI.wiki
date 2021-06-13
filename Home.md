@@ -21,4 +21,4 @@ Using ARCore's Depth API among Google APIs, you can determine which object is cl
 
 ### Presentation
 ***
-[![DARI-Final Presentation](https://img.youtube.com/vi/jHQkJftFvos/0.jpg)](https://www.youtube.com/watch?v=jHQkJftFvos)
+[![DARI-Final Presentation](https://img.youtube.com/vi/jHQkJftFvos/sddefault.jpg)](https://www.youtube.com/watch?v=jHQkJftFvos)
